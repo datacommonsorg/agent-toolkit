@@ -1,5 +1,7 @@
 # Data Commons MCP Server
 
+> **Archived:** The standalone Python MCP server in this repository is deprecated and no longer maintained. Data Commons MCP is now served directly from [datacommonsorg/mixer](https://github.com/datacommonsorg/mixer) at `https://api.datacommons.org/mcp`. See [docs.datacommons.org/mcp](https://docs.datacommons.org/mcp) for setup instructions.
+
 This is a Model Context Protocol (MCP) server for fetching public statistical data from [Data Commons](https://datacommons.org) instances.
 
 Data Commons is an open knowledge repository that provides a unified view across multiple public data sets and statistics.  This server allows any MCP-enabled agent or client to query the Data Commons knowledge graph.
